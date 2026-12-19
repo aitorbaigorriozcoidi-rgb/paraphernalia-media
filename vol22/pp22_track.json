@@ -1,1 +1,625 @@
-{"start": 0.0, "ar": 1.1307420494699647, "subs": [[2.05, 5.42, "Volume twenty-two. Avoir un châteaux."], [6.77, 10.03, "Language is the mirror of our culture, it explains"], [10.03, 13.35, "our history, tradition, desires and misconceptions."], [14.44, 16.11, "The expressions we use become"], [16.11, 18.18, "independent of their origins because"], [18.18, 21.64, "their meanings are more powerful than the story behind them."], [22.74, 26.0, "In Spanish when we want to talk about utopian ideas,"], [26.0, 28.94, "dreams or things that we believe are impossible"], [28.94, 31.45, "we say \"construir castillos en el aire\","], [31.45, 34.77, "in English we talk about building castles in the air."], [35.87, 39.38, "In French, the equivalent expression is to \"avoir des"], [39.38, 43.1, "châteaux en Espagne\" or \"bâtir des châteaux en Espagne\"."], [44.2, 46.93, "This chimeric expression is present in the"], [46.93, 49.97, "Ballad of the Rose already in the XIII century."], [51.2, 55.5, "Etienne Pasquier in the XVII century, explains that castles in"], [55.5, 57.65, "Spain were not built to prevent"], [57.65, 60.15, "enemies from invading the territory."], [62.74, 66.54, "This is one of many examples that shows how we understand the"], [66.54, 68.65, "world through legends and stories,"], [68.65, 70.65, "even used as a defense strategy."], [72.95, 74.68, "Every metaphor is a picture."]], "labels": [[6.42, 14.09, 0.02, 0.03, "[ARCHIVE]", "", "l"], [6.42, 14.09, 0.22, 0.03, "LANGUAGE", "g", "l"], [6.42, 14.09, 0.98, 0.03, "01 / 07", "", "r"], [6.42, 14.09, 0.02, 0.95, "ROBIN HOOD, DIR. ALLAN DWAN, 1922 · INTERNET ARCHIVE, PD", "g", "l"], [7.7, 14.09, 0.5, 0.1325, "THE MIRROR OF OUR CULTURE", "bar", "c"], [14.09, 22.39, 0.02, 0.03, "[ARCHIVE]", "", "l"], [14.09, 22.39, 0.22, 0.03, "ORIGINS", "g", "l"], [14.09, 22.39, 0.98, 0.03, "02 / 07", "", "r"], [14.09, 22.39, 0.02, 0.95, "SPAIN, 910–1492 · SHEPHERD, HISTORICAL ATLAS, 1911", "g", "l"], [16.04, 22.39, 0.5, 0.1325, "INDEPENDENT OF THEIR ORIGINS", "bar", "c"], [22.39, 35.52, 0.02, 0.03, "[ARCHIVE]", "", "l"], [22.39, 35.52, 0.22, 0.03, "THREE LANGUAGES", "g", "l"], [22.39, 35.52, 0.98, 0.03, "03 / 07", "", "r"], [22.39, 35.52, 0.02, 0.95, "GRANADA, 1741 · J. GILLRAY, 1808, THE MET · VUE D’OPTIQUE, 18TH C., RIJKSMUSEUM", "g", "l"], [23.55, 35.52, 0.0625, 0.6047, "ES", "bar inf", "l"], [23.99, 35.52, 0.0938, 0.6047, "CASTILLOS EN EL AIRE", "inf", "l"], [25.31, 35.52, 0.3594, 0.6047, "EN", "bar inf", "l"], [25.75, 35.52, 0.3906, 0.6047, "CASTLES IN THE AIR", "inf", "l"], [27.11, 35.52, 0.6562, 0.6047, "FR", "bar inf", "l"], [27.55, 35.52, 0.6875, 0.6047, "CHÂTEAUX EN ESPAGNE", "inf", "l"], [28.67, 35.52, 0.5, 0.6754, "= IMPOSSIBLE", "g inf", "c"], [35.52, 43.85, 0.02, 0.03, "[ARCHIVE]", "", "l"], [35.52, 43.85, 0.22, 0.03, "IN FRENCH", "g", "l"], [35.52, 43.85, 0.98, 0.03, "04 / 07", "", "r"], [35.52, 43.85, 0.02, 0.95, "CASTILLO DE GRAJAL, LEÓN · FOT. LAURENT · BIBLIOTECA DIGITAL DE CASTILLA Y LEÓN", "g", "l"], [38.66, 43.85, 0.5, 0.1325, "CHÂTEAUX EN ESPAGNE", "bar", "c"], [43.85, 50.85, 0.02, 0.03, "[ARCHIVE]", "", "l"], [43.85, 50.85, 0.22, 0.03, "THE ROMANCE OF THE ROSE", "g", "l"], [43.85, 50.85, 0.98, 0.03, "05 / 07", "", "r"], [43.85, 46.96, 0.02, 0.95, "ROMAN DE LA ROSE, FRANCE, C.1400 · WLB STUTTGART", "g", "l"], [46.96, 50.85, 0.02, 0.95, "ROMAN DE LA ROSE, BRUGES, C.1490 · BRITISH LIBRARY", "g", "l"], [49.04, 50.85, 0.5, 0.1325, "CHASTIAUS EN ESPAIGNE · XIII CENTURY", "bar", "c"], [50.85, 62.39, 0.02, 0.03, "[FIG. 01]", "", "l"], [50.85, 62.39, 0.22, 0.03, "A CASTLE THAT CANNOT EXIST", "g", "l"], [50.85, 62.39, 0.98, 0.03, "06 / 07", "", "r"], [50.85, 54.0, 0.02, 0.95, "ÉTIENNE PASQUIER, 17TH CENTURY · RIJKSMUSEUM", "g", "l"], [51.92, 54.0, 0.5469, 0.4788, "XVII CENTURY", "", "l"], [51.97, 54.0, 0.5469, 0.5318, "ÉTIENNE PASQUIER", "bar", "l"], [54.0, 62.39, 0.02, 0.95, "CASTILLO DE LA MOTA, MEDINA DEL CAMPO, 1870 · BIBLIOTECA DIGITAL DE CASTILLA Y LEÓN", "g", "l"], [54.92, 62.39, 0.0625, 0.5362, "CASTILLO DE LA MOTA, 1870", "g inf", "l"], [57.16, 62.39, 0.5156, 0.7292, "OPEN COUNTRY", "g inf", "l"], [58.64, 62.39, 0.75, 0.4819, "A CASTLE IN SPAIN", "bar inf", "l"], [59.12, 62.39, 0.5156, 0.4819, "A CASTLE", "inf", "l"], [62.39, 72.55, 0.02, 0.03, "[VOL. 22]", "", "l"], [62.39, 72.55, 0.22, 0.03, "AVOIR UN CHÂTEAUX", "g", "l"], [62.39, 72.55, 0.98, 0.03, "07 / 07", "", "r"], [62.39, 72.55, 0.02, 0.95, "ROBIN HOOD, DIR. ALLAN DWAN, 1922 · INTERNET ARCHIVE, PD", "g", "l"], [67.3, 72.55, 0.5, 0.1325, "LEGENDS AND STORIES", "bar", "c"], [72.55, 75.67, 0.5, 0.5, "EVERY METAPHOR IS A PICTURE", "bar", "c"], [80.13, 83.53, 0.5, 0.3529, "[PARAPHERNALIA.TIPS]", "", "c"], [80.13, 83.53, 0.5, 0.3817, "VOL. 022 — AVOIR UN CHÂTEAUX", "g", "c"], [80.13, 83.53, 0.5, 0.4393, "EVERY METAPHOR IS A PICTURE", "bar", "c"], [80.13, 83.53, 0.5, 0.5054, "AN ONGOING PROJECT BY", "g", "c"], [80.13, 83.53, 0.5, 0.5342, "AITOR BAIGORRI", "", "c"], [80.13, 83.53, 0.5, 0.5919, "EDITORIAL TEAM", "g", "c"], [80.13, 83.53, 0.5, 0.6207, "AITOR BAIGORRI, IRENE ESTRELLA & JOAN RAMIS", "", "c"]]}
+{
+"start": 0.0,
+"ar": 1.1307420494699647,
+"subs": [
+[
+2.05,
+5.42,
+"Volume twenty-two. Avoir un châteaux."
+],
+[
+6.77,
+10.03,
+"Language is the mirror of our culture, it explains"
+],
+[
+10.03,
+13.35,
+"our history, tradition, desires and misconceptions."
+],
+[
+14.44,
+16.11,
+"The expressions we use become"
+],
+[
+16.11,
+18.18,
+"independent of their origins because"
+],
+[
+18.18,
+21.64,
+"their meanings are more powerful than the story behind them."
+],
+[
+22.76,
+26.0,
+"In Spanish when we want to talk about utopian ideas,"
+],
+[
+26.0,
+29.75,
+"dreams or things that we believe are impossible, we say"
+],
+[
+29.75,
+31.6,
+"\"construir castillos en el aire\";"
+],
+[
+31.75,
+33.95,
+"in English we talk about building"
+],
+[
+33.95,
+35.4,
+"\"castles in the air\"."
+],
+[
+35.9,
+38.8,
+"In French, the equivalent expression is"
+],
+[
+38.8,
+40.95,
+"\"avoir des châteaux en Espagne\""
+],
+[
+40.95,
+41.5,
+"or"
+],
+[
+41.5,
+43.7,
+"\"bâtir des châteaux en Espagne\"."
+],
+[
+46.2,
+48.93,
+"This chimeric expression is present in the"
+],
+[
+48.93,
+51.97,
+"Ballad of the Rose already in the XIII century."
+],
+[
+53.2,
+57.5,
+"Etienne Pasquier in the XVII century, explains that castles in"
+],
+[
+57.5,
+59.65,
+"Spain were not built to prevent"
+],
+[
+59.65,
+62.15,
+"enemies from invading the territory."
+],
+[
+64.74,
+68.54,
+"This is one of many examples that shows how we understand the"
+],
+[
+68.54,
+70.65,
+"world through legends and stories,"
+],
+[
+70.65,
+72.65,
+"even used as a defense strategy."
+],
+[
+74.95,
+77.8,
+"To translate is to redraw."
+],
+[
+79.2,
+80.2,
+"Adiós."
+],
+[
+80.3,
+81.1,
+"Bye."
+],
+[
+81.2,
+82.2,
+"Au revoir."
+],
+[
+82.5,
+83.4,
+"Bye!"
+]
+],
+"labels": [
+[
+6.42,
+14.09,
+0.02,
+0.03,
+"[ARCHIVE]",
+"",
+"l"
+],
+[
+6.42,
+14.09,
+0.22,
+0.03,
+"LANGUAGE",
+"g",
+"l"
+],
+[
+6.42,
+14.09,
+0.98,
+0.03,
+"01 / 06",
+"",
+"r"
+],
+[
+6.42,
+14.09,
+0.02,
+0.95,
+"ROBIN HOOD, DIR. ALLAN DWAN, 1922 · INTERNET ARCHIVE, PD",
+"g",
+"l"
+],
+[
+7.7,
+14.09,
+0.5,
+0.1325,
+"THE MIRROR OF OUR CULTURE",
+"bar",
+"c"
+],
+[
+14.09,
+22.39,
+0.02,
+0.03,
+"[ARCHIVE]",
+"",
+"l"
+],
+[
+14.09,
+22.39,
+0.22,
+0.03,
+"ORIGINS",
+"g",
+"l"
+],
+[
+14.09,
+22.39,
+0.98,
+0.03,
+"02 / 06",
+"",
+"r"
+],
+[
+14.09,
+18.4,
+0.02,
+0.95,
+"METROPOLIS, DIR. FRITZ LANG, 1927 · INTERNET ARCHIVE",
+"g",
+"l"
+],
+[
+16.04,
+22.39,
+0.5,
+0.1325,
+"INDEPENDENT OF THEIR ORIGINS",
+"bar",
+"c"
+],
+[
+18.4,
+22.39,
+0.02,
+0.95,
+"TURRIS BABEL, ATHANASIUS KIRCHER, AMSTERDAM, 1679 · THE MET",
+"g",
+"l"
+],
+[
+22.39,
+46.15,
+0.02,
+0.03,
+"[ARCHIVE]",
+"",
+"l"
+],
+[
+22.39,
+46.15,
+0.22,
+0.03,
+"THREE LANGUAGES",
+"g",
+"l"
+],
+[
+22.39,
+46.15,
+0.98,
+0.03,
+"03 / 06",
+"",
+"r"
+],
+[
+22.39,
+43.496,
+0.02,
+0.95,
+"BACK OF THE MIKE, JAM HANDY ORGANIZATION, 1938 · INTERNET ARCHIVE",
+"g",
+"l"
+],
+[
+29.8,
+46.15,
+0.0625,
+0.6047,
+"ES",
+"bar inf",
+"l"
+],
+[
+30.24,
+46.15,
+0.0938,
+0.6047,
+"CASTILLOS EN EL AIRE",
+"inf",
+"l"
+],
+[
+34.02,
+46.15,
+0.3594,
+0.6047,
+"EN",
+"bar inf",
+"l"
+],
+[
+34.46,
+46.15,
+0.3906,
+0.6047,
+"CASTLES IN THE AIR",
+"inf",
+"l"
+],
+[
+38.86,
+46.15,
+0.6562,
+0.6047,
+"FR",
+"bar inf",
+"l"
+],
+[
+39.3,
+46.15,
+0.6875,
+0.6047,
+"CHÂTEAUX EN ESPAGNE",
+"inf",
+"l"
+],
+[
+43.496,
+46.15,
+0.02,
+0.95,
+"GRANADA, 1741 · J. GILLRAY, 1808, THE MET · VUE D’OPTIQUE, 18TH C., RIJKSMUSEUM",
+"g",
+"l"
+],
+[
+43.9,
+46.15,
+0.5,
+0.6754,
+"= IMPOSSIBLE",
+"g inf",
+"c"
+],
+[
+46.15,
+52.85,
+0.02,
+0.03,
+"[ARCHIVE]",
+"",
+"l"
+],
+[
+46.15,
+52.85,
+0.22,
+0.03,
+"THE ROMANCE OF THE ROSE",
+"g",
+"l"
+],
+[
+46.15,
+52.85,
+0.98,
+0.03,
+"04 / 06",
+"",
+"r"
+],
+[
+46.15,
+48.96,
+0.02,
+0.95,
+"ROMAN DE LA ROSE, FRANCE, C.1400 · WLB STUTTGART",
+"g",
+"l"
+],
+[
+48.96,
+52.85,
+0.02,
+0.95,
+"ROMAN DE LA ROSE, BRUGES, C.1490 · BRITISH LIBRARY",
+"g",
+"l"
+],
+[
+51.04,
+52.85,
+0.5,
+0.1325,
+"CHASTIAUS EN ESPAIGNE · XIII CENTURY",
+"bar",
+"c"
+],
+[
+52.85,
+64.39,
+0.02,
+0.03,
+"[FIG. 01]",
+"",
+"l"
+],
+[
+52.85,
+64.39,
+0.22,
+0.03,
+"A CASTLE THAT CANNOT EXIST",
+"g",
+"l"
+],
+[
+52.85,
+64.39,
+0.98,
+0.03,
+"05 / 06",
+"",
+"r"
+],
+[
+52.85,
+56.0,
+0.02,
+0.95,
+"ÉTIENNE PASQUIER, 17TH CENTURY · RIJKSMUSEUM",
+"g",
+"l"
+],
+[
+53.92,
+56.0,
+0.5469,
+0.531,
+"XVII CENTURY",
+"",
+"l"
+],
+[
+53.97,
+56.0,
+0.5469,
+0.508,
+"ÉTIENNE PASQUIER",
+"bar",
+"l"
+],
+[
+56.0,
+59.16,
+0.02,
+0.95,
+"CASTILLO DE LA MOTA, MEDINA DEL CAMPO, 1870 · BIBLIOTECA DIGITAL DE CASTILLA Y LEÓN",
+"g",
+"l"
+],
+[
+56.92,
+59.16,
+0.1148,
+0.8313,
+"CASTILLO DE LA MOTA, 1870",
+"g inf",
+"l"
+],
+[
+59.16,
+64.39,
+0.03125,
+0.6917,
+"OPEN COUNTRY",
+"g inf",
+"l"
+],
+[
+60.64,
+64.39,
+0.03125,
+0.6113,
+"THE ENEMY",
+"inf",
+"l"
+],
+[
+61.12,
+64.39,
+0.5,
+0.7376,
+"A CASTLE IN SPAIN",
+"bar inf",
+"c"
+],
+[
+64.39,
+74.55,
+0.02,
+0.03,
+"[VOL. 22]",
+"",
+"l"
+],
+[
+64.39,
+74.55,
+0.22,
+0.03,
+"AVOIR UN CHÂTEAUX",
+"g",
+"l"
+],
+[
+64.39,
+74.55,
+0.98,
+0.03,
+"06 / 06",
+"",
+"r"
+],
+[
+64.39,
+74.55,
+0.02,
+0.95,
+"ROBIN HOOD, DIR. ALLAN DWAN, 1922 · INTERNET ARCHIVE, PD",
+"g",
+"l"
+],
+[
+69.3,
+74.55,
+0.5,
+0.1325,
+"LEGENDS AND STORIES",
+"bar",
+"c"
+],
+[
+74.55,
+77.67,
+0.5,
+0.5,
+"TO TRANSLATE IS TO REDRAW",
+"bar",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.3529,
+"[PARAPHERNALIA.TIPS]",
+"",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.3817,
+"VOL. 022 — AVOIR UN CHÂTEAUX",
+"g",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.4393,
+"TO TRANSLATE IS TO REDRAW",
+"bar",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.5054,
+"AN ONGOING PROJECT BY",
+"g",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.5342,
+"AITOR BAIGORRI",
+"",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.5919,
+"EDITORIAL TEAM",
+"g",
+"c"
+],
+[
+82.13,
+85.5,
+0.5,
+0.6207,
+"AITOR BAIGORRI, IRENE ESTRELLA & JOAN RAMIS",
+"",
+"c"
+]
+]
+}
